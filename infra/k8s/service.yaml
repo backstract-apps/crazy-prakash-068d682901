@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: crazy-prakash-068d682901-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: crazy-prakash-068d682901
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
